@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Refer a friend | Lamb Co. Cleaning</title>
+  <meta name="description" content="Earn a $50 Lamb Co. Cleaning credit for referring a friend, up to $400 annually.">
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
+</head>
+<body class="cleaning-site">
+  <aside class="referral-banner">
+    <a href="referrals.html">Refer a friend and earn a $50 cleaning credit <span>Learn more <span aria-hidden="true">→</span></span></a>
+  </aside>
+  <nav aria-label="Main navigation">
+    <ul class="nav-links">
+        <li><a class="btn primary" href="index.html">Home</a></li>
+        <li><a class="btn primary" href="checklist.html">Checklist</a></li>
+        <li><a class="btn primary" href="referrals.html" aria-current="page">Referrals</a></li>
+        <li><a class="btn primary" href="index.html#contact">Contact</a></li>
+    </ul>
+  </nav>
+  <main class="wrap">
+    <header class="photo-hero referral-photo">
+      <div class="hero-content">
+        <a href="index.html"><img src="assets/logo.jpg" alt="Lamb Co. Cleaning home" class="site-logo"></a>
+        <h1>Refer a friend. Earn a $50 cleaning credit.</h1>
+        <p>Share Lamb Co. Cleaning with someone you know and earn up to $400 in cleaning credits per year.</p>
+        <a class="btn primary" href="#referral-form">Refer a friend</a>
+      </div>
+    </header>
+    <section class="section" aria-labelledby="how-it-works">
+      <h2 id="how-it-works">How it works</h2>
+      <ol class="detail-grid referral-steps">
+        <li class="card"><strong>Tell a friend.</strong> Share Lamb Co. Cleaning with someone who could use a hand around the house.</li>
+        <li class="card"><strong>Introduce them.</strong> Email us using the form below so we know who made the referral.</li>
+        <li class="card"><strong>Earn cleaning credit.</strong> Lamb Co. will follow up about your referral and the $50 credit.</li>
+      </ol>
+    </section>
+    <section class="detail-grid referral-details">
+      <div class="card" id="referral-form">
+        <h2>Make a referral</h2>
+        <p>The form opens a draft in your email app. Send it from there to share your referral with Lamb Co.</p>
+        <form id="referral-email" hidden>
+          <label>Your name <input name="name" autocomplete="name" required maxlength="120"></label>
+          <label>Your email <input name="email" type="email" autocomplete="email" required maxlength="200"></label>
+          <label>Friend’s name <input name="friend" required maxlength="120"></label>
+          <label>Friend’s email (optional, with their permission) <input name="friendEmail" type="email" maxlength="200"></label>
+          <button class="btn primary" type="submit">Open email draft</button>
+        </form>
+        <a class="checklist-link" href="mailto:lambcocleaningco@gmail.com?subject=Lamb%20Co.%20referral">Write a referral email instead</a>
+      </div>
+      <div class="card">
+        <h2>Referral questions</h2>
+        <details><summary>Who receives the credit?</summary><p>The person who makes the referral receives the $50 cleaning credit.</p></details>
+        <details><summary>How much credit can I earn?</summary><p>You can earn up to $400 in referral cleaning credits annually.</p></details>
+        <details><summary>Where can I ask about my referral?</summary><p><a class="checklist-link" href="mailto:lambcocleaningco@gmail.com?subject=Referral%20question">Email Lamb Co. Cleaning</a> to ask about your referral or credit.</p></details>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap footer site-footer">
+    <div class="footer-social">
+      <a href="https://www.facebook.com/lambcocleaningco/" target="_blank" rel="noopener" aria-label="Lamb Co. Cleaning on Facebook">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M14 22v-9h3l.5-4H14V7c0-1 .3-2 2-2h2V2h-3c-3.3 0-5 2-5 5v2H7v4h3v9z"/></svg>
+      </a>
+      <a href="https://www.instagram.com/lambcocleaning/" target="_blank" rel="noopener" aria-label="Lamb Co. Cleaning on Instagram">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+      </a>
+    </div>
+    <div>© <span id="y"></span> Lamb Co. Cleaning</div>
+  </footer>
+</body>
+</html>

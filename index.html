@@ -28,21 +28,25 @@
   <link rel="stylesheet" href="styles.css" />
 </head>
 
-<body>
+<body class="cleaning-site">
+  <aside class="referral-banner">
+    <a href="referrals.html">Refer a friend and earn a $50 cleaning credit <span>Learn more <span aria-hidden="true">→</span></span></a>
+  </aside>
   <nav aria-label="Main navigation">
     <div>
       <ul class="nav-links">
         <li><a class="btn primary"href="#services">Services</a></li>
         <li><a class="btn primary"href="#about">About</a></li>
+        <li><a class="btn primary" href="checklist.html">Checklist</a></li>
         <li><a class="btn primary"href="#contact">Contact</a></li>
       </ul> 
     </div>
   </nav>
 
-  <header class="wrap hero" >
+  <header class="wrap hero photo-hero home-photo">
     <div class="hero-content">
       <img src="assets/logo.jpg" alt="Lamb Co. Cleaning logo" class="site-logo">
-      <h1 style="font-size: medium;text-align:center">Trusted Home, Business & Airbnb Cleaning in St. Albert, AB and surrounding areas</h1>
+      <h1>Trusted Home, Business & Airbnb Cleaning in St. Albert, AB and surrounding areas</h1>
       <p class="sub" style="text-align:center">Reliable, detail-focused home, business, and Airbnb cleaning using organic products. Serving St.Albert & surrounding areas.</p>
     </div>
   </header>
@@ -53,7 +57,6 @@
         <a class="btn primary" href="#testimonials">Read Reviews</a>
         <a class="btn primary" href="mailto:lambcocleaningco@gmail.com?subject=Cleaning%20Quote%20Request&body=Hi%20Lamb%20Co%20Cleaning,%0D%0A%0D%0AI'd%20like%20a%20quote.%0D%0A%0D%0AName:%0D%0APhone:%0D%0AAddress/Area:%0D%0AService%20type%20(Standard/Deep/Move-in-out/Airbnb):%0D%0APreferred%20days/times:%0D%0ADetails:%0D%0A">Email for a Quote</a>
       </div>
-    </div>
   </section>
 
   <section id="about" class="wrap section about">
@@ -71,7 +74,7 @@
   </section>
 
   <section class="wrap features">
-    <div class="features-band">
+    <div class="features-band photo-features">
       <h3 style="text-align:center">What to expect with Lamb Co. Cleaning</h3>
       <div class="features-grid" style="text-align:center">
         <div class="card"><h3>Vetted Cleaners</h3><p class="muted">Background checked and insured.</p></div>
@@ -90,7 +93,7 @@
           <article class="service card">
             <h3>Standard Cleaning</h3>
             <p class="desc">A thorough bi-weekly  or monthly cleaning to keep your home fresh — kitchens, bathrooms, bedrooms and living areas.</p>
-            <div class="service-cta"><a class="btn primary" href="mailto:lambcocleaningco@gmail.com?subject=Standard%20Cleaning%20Quote">Get a Quote</a></div>
+            <div class="service-cta"><a class="btn primary" href="mailto:lambcocleaningco@gmail.com?subject=Standard%20Cleaning%20Quote">Get a Quote</a> <a class="checklist-link" href="checklist.html">See checklist</a></div>
           </article>
 
           <article class="service card">
@@ -195,11 +198,6 @@
 
     </div>
 
-    <div style="text-align:center">
-      <a class="btn primary" href="https://www.instagram.com/lambcocleaning/" target="_blank">View Instagram</a>
-      <a class="btn primary" href="https://www.facebook.com/lambcocleaningco/" target="_blank">View Facebook</a>
-    </div>
-
     <section class="section contact" id="contact">
       <h2 style="text-align:center">Contact</h2>
       <p class="muted" style="text-align:center">Fastest response: email with a few details about your home and what you need.</p>
@@ -213,7 +211,15 @@
     </section>
   </main>
 
-  <footer class="wrap footer">
+  <footer class="wrap footer site-footer">
+    <div class="footer-social">
+      <a href="https://www.facebook.com/lambcocleaningco/" target="_blank" rel="noopener" aria-label="Lamb Co. Cleaning on Facebook">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M14 22v-9h3l.5-4H14V7c0-1 .3-2 2-2h2V2h-3c-3.3 0-5 2-5 5v2H7v4h3v9z"/></svg>
+      </a>
+      <a href="https://www.instagram.com/lambcocleaning/" target="_blank" rel="noopener" aria-label="Lamb Co. Cleaning on Instagram">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+      </a>
+    </div>
     <div>© <span id="y"></span> Lamb Co. Cleaning</div>
   </footer>
 
